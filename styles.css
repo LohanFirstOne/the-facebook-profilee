@@ -1,0 +1,178 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Source Code Pro', monospace;
+  font-size: 12px;
+  background: #3b5998;
+}
+
+.haut {
+  background: #3b5998;
+  height: 40px;
+  border-bottom: 1px solid #365899;
+}
+
+.titre {
+  color: #ffffff;
+  font-size: 18px;
+  float: left;
+  margin: 8px 20px;
+}
+
+.menu {
+  float: right;
+  margin: 12px 20px;
+}
+
+.menu a {
+  color: #ffffff;
+  margin-left: 15px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.contenu {
+  display: flex;
+}
+
+.gauche {
+  width: 180px;
+  background: #ffffff;
+  min-height: 600px;
+  padding: 10px;
+}
+
+.gauche a {
+  display: block;
+  color: #3b5998;
+  text-decoration: none;
+  padding: 3px 0;
+  font-size: 11px;
+}
+
+.recherche {
+  padding: 10px;
+  background: #e8e8e8;
+  margin-bottom: 10px;
+}
+
+.recherche input {
+  width: 90%;
+}
+
+.img1 {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.milieu {
+  flex: 1;
+  background: #ffffff;
+  margin: 0 20px;
+  padding: 15px;
+}
+
+.droite1 {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.colonnes {
+  display: flex;
+}
+
+.col1 {
+  flex: 1;
+  margin-right: 15px;
+}
+
+.col2 {
+  flex: 1;
+}
+
+.entete {
+  background: #365899;
+  color: #ffffff;
+  padding: 5px 10px;
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+.cadre {
+  border: 1px solid #c1c1c1;
+  margin-bottom: 15px;
+}
+
+.centre {
+  text-align: center;
+  padding: 20px;
+}
+
+.centre img {
+  border: 3px solid #3b5998;
+}
+
+.message {
+  padding: 10px;
+}
+
+.message input {
+  width: 95%;
+  padding: 3px;
+  border: 1px solid #c1c1c1;
+}
+
+.texte {
+  padding: 10px;
+  font-size: 12px;
+  color: #000000;
+}
+
+.espace {
+  margin-top: 10px;
+}
+
+.amis {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+.ami {
+  text-align: center;
+  margin: 10px;
+  font-size: 11px;
+}
+
+.ami img {
+  width: 80px;
+  height: 100px;
+  border: 1px solid #a8a8a8;
+}
+
+.infos {
+  padding: 10px;
+}
+
+.ligne {
+  margin: 5px 0;
+  font-size: 12px;
+}
+
+.gras {
+  font-weight: bold;
+  display: inline-block;
+  width: 120px;
+  color: #000000;
+}
+
+.bleu {
+  color: #365899;
+}
+
+.bas {
+  text-align: center;
+  color: #a8a8a8;
+  font-size: 11px;
+  margin: 20px;
+}
